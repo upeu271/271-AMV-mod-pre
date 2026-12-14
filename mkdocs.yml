@@ -1,0 +1,73 @@
+site_name: "Análisis Multivariado - Portafolio de proyectos"
+site_url: "https://upeu271.github.io/271amv-corp-portafolio/"
+repo_url: "https://github.com/upeu271/271amv-corp-portafolio"
+repo_name: "upeu271/271amv-corp-portafolio"
+docs_dir: docs
+
+nav:
+  - Inicio: index.md
+  - Guía de Proyecto Sello:
+      - Guía del proyecto: proyecto-sello/index.md
+      - Brief técnico: proyecto-sello/brief.md
+      - Producto U1: proyecto-sello/u1-producto.md
+      - Producto U2: proyecto-sello/u2-producto.md
+      - Producto U3: proyecto-sello/u3-producto.md
+      - Producto U4 / Artículo empírico: proyecto-sello/u4-producto.md
+      - Matriz de competencias: proyecto-sello/matriz-competencias.md
+  - Silabos:
+      - Silabo 2026-2: silabo_curso_2026_2.md
+      # Descomentar cuando termine la revisión (y quitar la línea del .gitignore):
+      # - Silabo 2027-1: silabo_curso_2027_1.md
+  - "I. Modelos descriptivos y exploratorios":
+      - "S1 - Análisis exploratorio de datos": sesiones/S01_Analisis_exploratorio.md
+      - "S2 - Análisis descriptivo de datos": sesiones/S02_Analisis_descriptivo.md
+      - "S3 - Análisis factorial y PCA": sesiones/S03_Analisis_factorial_PCA.md
+      - "S4 - Modelos de clustering": sesiones/S04_Clustering.md
+      - "S5 - Evaluación de la Unidad I": sesiones/S05_Evaluacion_Unidad_1.md
+  - "II. Modelos de proyección":
+      - "S6 - Análisis de series de tiempo": sesiones/S06_Series_de_tiempo.md
+      - "S7 - Pronósticos": sesiones/S07_Pronosticos.md
+      - "S8 - Regresión múltiple": sesiones/S08_Regresion_multiple.md
+      - "S9 - Validación de la regresión múltiple": sesiones/S09_Validacion_regresion.md
+      - "S10 - Evaluación de la Unidad II": sesiones/S10_Evaluacion_Unidad_2.md
+  - "III. Pronóstico con redes neuronales":
+      - "S11 - Optimización": sesiones/S11_Optimizacion.md
+      - "S12 - Redes neuronales": sesiones/S12_Redes_neuronales.md
+      - "S13 - Perceptrones": sesiones/S13_Perceptrones.md
+      - "S14 - Redes neuronales convolucionales": sesiones/S14_Redes_convolucionales.md
+      - "S15 - Evaluación de la Unidad III": sesiones/S15_Evaluacion_Unidad_3.md
+  - "IV. Artículo empírico":
+      - "S16 - Artículo empírico y Jornada Científica": sesiones/S16_Articulo_empirico.md
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: es
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.magiclink
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+plugins:
+  - search
